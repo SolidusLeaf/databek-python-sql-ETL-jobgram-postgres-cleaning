@@ -1,0 +1,2 @@
+# Keep line breaks inside CSV values exactly as they are
+*.csv -text

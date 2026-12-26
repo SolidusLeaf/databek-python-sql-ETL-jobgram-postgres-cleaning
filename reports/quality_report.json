@@ -1,0 +1,130 @@
+{
+  "locations": {
+    "rows_marked_online": 117,
+    "distinct_locations": 336,
+    "vacancies_per_uzbek_region": {
+      "Toshkent shahri": 12086,
+      "Andijon viloyati": 2346,
+      "Unknown": 2204,
+      "Toshkent viloyati": 1218,
+      "Farg'ona viloyati": 751,
+      "Xorazm viloyati": 672,
+      "Buxoro viloyati": 455,
+      "Samarqand viloyati": 393,
+      "Namangan viloyati": 281,
+      "Qashqadaryo viloyati": 215,
+      "Navoiy viloyati": 185,
+      "Jizzax viloyati": 126,
+      "Surxondaryo viloyati": 105,
+      "Sirdaryo viloyati": 89,
+      "Qoraqalpog'iston Respublikasi": 76
+    },
+    "distinct_raw_city": 690,
+    "distinct_clean_city": 300
+  },
+  "occupations": {
+    "raw_rows": 30896,
+    "dropped_corrupted_or_empty": 6705,
+    "distinct_raw": 6830,
+    "distinct_clean": 5618
+  },
+  "skills": {
+    "raw_rows": 50288,
+    "rows_after_split": 52501,
+    "dropped_corrupted_or_empty": 12096,
+    "duplicate_job_skill_pairs_removed": 7,
+    "distinct_raw": 23191,
+    "distinct_clean": 18153,
+    "job_skill_links": 40395
+  },
+  "channels": {
+    "listed": 21,
+    "unlisted_seen_in_messages": 4,
+    "jobs_message_not_found": 2738,
+    "jobs_false_link_rejected": 20
+  },
+  "jobs": {
+    "raw_rows": 22849,
+    "dropped_not_vacancy": 233,
+    "invalid_created_at": 0,
+    "without_occupation": 7577,
+    "loaded_rows": 22616
+  },
+  "salary": {
+    "status_counts": {
+      "parsed": 16113,
+      "unparsed": 3432,
+      "negotiable": 2506,
+      "missing": 565
+    },
+    "original_currency_counts": {
+      "UZS": 14296,
+      "USD": 989,
+      "RUB": 788,
+      "EUR": 38,
+      "KZT": 2
+    },
+    "period_counts": {
+      "month": 15437,
+      "day": 609,
+      "week": 44,
+      "hour": 23
+    },
+    "imputed_total": 6503,
+    "imputed_by_status_and_method": {
+      "missing/global_mean": 352,
+      "missing/occupation_mean": 213,
+      "negotiable/global_mean": 1447,
+      "negotiable/occupation_mean": 1059,
+      "unparsed/global_mean": 2735,
+      "unparsed/occupation_mean": 697
+    },
+    "global_mean_uzs": 6700691,
+    "occupations_with_usable_mean": 516
+  },
+  "fields": {
+    "jobs_per_field": {
+      "Sales & Customer Service": 5839,
+      "Unknown": 4812,
+      "Manufacturing & Production": 2842,
+      "Other": 2122,
+      "Business": 1533,
+      "Transport & Logistics": 1362,
+      "Hospitality & Food Service": 1328,
+      "Household & Personal Services": 728,
+      "Construction & Repair": 669,
+      "IT": 390,
+      "Education": 299,
+      "Media & Design": 288,
+      "Healthcare": 240,
+      "Agriculture": 164
+    },
+    "classified_by_source": {
+      "occupation": 12152,
+      "job_name": 2584,
+      "keywords": 800,
+      "all_occupations": 146
+    }
+  },
+  "exchange_rates": {
+    "source": "Central Bank of Uzbekistan (cbu.uz)",
+    "date": "2024-11-29",
+    "to_uzs": {
+      "UZS": 1.0,
+      "USD": 12865.05,
+      "EUR": 13550.76,
+      "RUB": 116.73,
+      "KZT": 24.97
+    }
+  },
+  "db_row_counts": {
+    "dim_locations": 336,
+    "dim_occupations": 5618,
+    "dim_skills": 18150,
+    "dim_channels": 26,
+    "dim_fields": 14,
+    "fact_jobs": 22616,
+    "bridge_job_skills": 40395,
+    "bridge_job_occupations": 24170
+  }
+}

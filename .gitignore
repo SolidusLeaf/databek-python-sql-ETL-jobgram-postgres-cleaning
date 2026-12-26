@@ -1,0 +1,11 @@
+# Original export: contains phone numbers and other personal data (see README, "Dataset and personal data")
+data/dataset/
+
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
